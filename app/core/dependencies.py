@@ -3,7 +3,7 @@ from fastapi.security.api_key import APIKeyHeader
 from jose import JWTError, jwt
 from sqlalchemy.orm import Session
 from app.db.database import get_db
-from app.models.user import User
+from app.models.agent import User
 import os
 from dotenv import load_dotenv
 

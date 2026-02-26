@@ -2,8 +2,8 @@ from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 from sqlalchemy import func
 from app.db.database import get_db
-from app.models.call import Call
-from app.models.user import User
+from Backend.app.models.booth_data import Call
+from Backend.app.models.agent import User
 from app.core.dependencies import get_current_user, require_manager, require_chief
 
 router = APIRouter(prefix="/dashboard", tags=["dashboard"])
